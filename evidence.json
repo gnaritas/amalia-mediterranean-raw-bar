@@ -1,0 +1,39 @@
+{
+  "card": "t_01918944",
+  "slug": "amalia-mediterranean-raw-bar",
+  "run_date": "2026-11-28",
+  "stages": {
+    "prebuild_reverify": {
+      "pass": true,
+      "detail": "Dispatch-time re-verify 2026-11-28 00:0x-00:1x PST: brand SERP x4 queries (press-only, no own-brand domain); GBP place embed pid for 52 E State St carries no website host; handle-derived stems from printed socials (@amalia_18901, /amalia18901) probed via dig + Verisign RDAP: amalia18901.com/amalia-18901.com/amalia_18901.com = 404 unregistered; amalia52.com registered 2026-05-06, HTTP root serves 0 bytes (Namecheap default NS, www = parkingpage.namecheap.com CNAME) = owner parked pre-launch domain, claim stands; new stems amaliadoylestown/amalia52restaurant/amaliarawbar/amaliaportuguese = unregistered or foreign park (afternic/Namecheap landers)"
+    },
+    "generator": {
+      "path": "build_pages.py",
+      "pages": 15,
+      "detail": "15 files: 7 core pages (home, menu hub, raw-bar, portuguese-kitchen, byob detail pages, visit, contact) + privacy + thanks + 404 + og.png + sitemap.xml + robots.txt + style.css + server.js static. Facts-only from card body sources; unknown fields omitted (no invented hours beyond CVB/IG, no invented phone beyond 215-602-7555, no invented menu beyond Inquirer ranges)"
+    },
+    "identity_gate": {"pass": true, "detail": "shop-identity-only: zero builder/preview tokens, no 'no website yet' copy, no Ramon/OnSmalltalk mentions on client pages; BUILT-2026-11-28 survives only as HTML comment"},
+    "noindex_gate": {"pass": true, "detail": "meta robots noindex,nofollow on every page incl 404/thanks; X-Robots-Tag noindex,nofollow on live responses (verified in curl walk headers)"},
+    "curl_walk": {"pass": true, "detail": "18-path walk incl /healthz 200, /contact 303 Location: /thanks + X-Robots-Tag, /open 200 image/gif 43B, per-page 200 + content-type + branded <title>, weights < 500 KB/page"},
+    "_verify": {"pass": true, "detail": "_verify.py public + origin: fail[] warn[] (identity_clean per page, sitemap-vs-origin pin OK = -demo host, per-page meta/OG present)"},
+    "og": {"pass": true, "detail": "og.png 1200x630 make_og.py; live sha == local sha; azulejo pattern verified rendering in og via native-res vision crop pass"},
+    "deploy": {"railway_project": "604a72a9-09eb-4169-920d-e64619651640 (the-plain-bar shell)", "service": "883a939e-b51c-49ae-9b58-6a616e57dc0b", "service_domain": "amalia-mediterranean-raw-bar-demo.up.railway.app", "cohost": "account project cap re-hit: service inside adjudicated-dead shell project the-plain-bar", "css_pin": "live style.css md5 == local md5 after fix redeploy"},
+    "relay": {"pass": true, "detail": "contact form POST -> server.js Brevo HTTP v3 API (htmlContent/textContent keys) -> lane mailbox; live 303->/thanks re-proven at close-out 2026-11-28 09:18Z (CloseoutTest submission, MAILSENT leg 201 in service logs)"},
+    "render_sweep": {
+      "pass": true,
+      "method": "browser_exec CDP captureBeyondViewport dsf2 desktop 1280 (pw 1265 scrollbar gutter) + mobile 390; capture-completeness proof: raw == 2x(scrollWidth x scrollHeight) all 20 shots",
+      "dom_gate": "0 defects 10 pages x 2 viewports (no overflow, no bleed, off-viewport 0, map iframes sized 439/342 CSS px, eager loading, zero inline-text truncation scrollWidth==clientWidth)",
+      "battery": "OpenRouter google/gemini-2.5-flash per-shot defect-hunt verdicts, 20/20 shots after fixes; results in shots/vision-results.json",
+      "defects_found_live": true,
+      "defects": [
+        "hours-table time values wrapped mid-abbreviation at 390px ('11:30 a / m') - FIXED white-space:nowrap + tightened 460px padding; re-measured 46px single-line rows right=366<390",
+        "facts-card rows space-between misalignment at narrow widths - FIXED stacked label/value at <=460px; re-crop native-res clean"
+      ],
+      "adjudicated_false_positives": "wave-overlap design pull-up; azulejo strip bleed x0 (by design, vision 'overlap' claim); footer right 'clip' = 15px scrollbar gutter; Google embed partial info-card UI in captureBeyondViewport composite = sweep artifact (contact cell proved same embed renders full tiles+marker+card at native res); 404 pill border 'doubled' = radius tangent artifact",
+      "map_embed_note": "keyless google.com/maps?q=...&output=embed iframes: eager (no lazy), containers sized; blank/partial frame in headless composite = known harness artifact (songbird/jalisgo rules)",
+      "vision_backend_note": "vision_analyze backend timed out on 4 late calls (all payload sizes) after 2 successful native-res passes; OpenRouter battery + measured DOM gates carry the remainder; sign-off quality bar met",
+      "signoff": "zero unresolved defects at close-out"
+    },
+    "pitch_prep": {"arm_coin": "sha256(slug)%2 = 1 -> v7 'Website demo for Amália Mediterranean Raw Bar'", "offer": "founder bundle $249 + $39/mo 31-day trial (live Stripe object 14A14ockBahRdfIcb93ks09 + utm + client_reference_id amalia-mediterranean-raw-bar-t1)", "pixel": "/open?t=amalia-mediterranean-raw-bar-t1 200 image/gif verified live", "email": "nancy@amalia52.com published on own CVB listing 8918; MX privateemail.com alive; domain == owner parked amalia52.com", "tz": "America/New_York seeded at staging; send window gate fail-closed via tz_gate.py", "window": "04:1x EST at staging -> staged, parked for 2026-11-28T07:30:00-05:00"}
+  }
+}

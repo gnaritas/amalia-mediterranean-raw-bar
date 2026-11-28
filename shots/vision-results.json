@@ -1,0 +1,83 @@
+{
+ "404-desktop.png": {
+  "verdict": "DEFECTS",
+  "text": "- The \"404\" text is slightly misaligned to the left compared to the main heading \"That page isn't on the menu.\"\n- The \"Back to Am\u00e1lia\" button has a different background color and border style than the \"Menu\" and \"Hours & directions\" buttons, creating an inconsistent visual style for interactive elements.\n- The horizontal blue/orange gradient line is not centered horizontally on the page.\n- In the footer, the text \"Pennsylvania.\" is on a separate line from the rest of the introductory sentence, creating an uneven line break.\n- In the footer, the text \"COURTYARD OFF STATE STREET \u00b7 DOYLESTOWN, PENNSYLVANIA\" is not aligned with the text above it.\n\nVERDICT: DEFECTS"
+ },
+ "404-mobile.png": {
+  "verdict": "DEFECTS",
+  "text": "- The \"Menu\" button is partially cut off on the right side.\n- The \"Hours & directions\" button has an uneven border, with the bottom and right borders appearing thicker or duplicated.\n\nVERDICT: DEFECTS"
+ },
+ "byob-desktop.png": {
+  "verdict": "DEFECTS",
+  "text": "The text \"for the chouri\u00e7o\" under \"Baga\" is clipped at the right edge.\n\nVERDICT: DEFECTS"
+ },
+ "byob-mobile.png": {
+  "verdict": "DEFECTS",
+  "text": "- The \"Am\u00e1lia Mediterranean Raw Bar\" text in the header is clipped.\n- The \"BYOB\" text in the header is clipped.\n- The \"Visit\" text in the header is clipped.\n- The \"Call (215) 602-7555\" text in the header is clipped.\n- The blue border around the \"From the review\" box is clipped on the right side.\n- The \"Ask about tonight\" button is clipped on the right side.\n- The \"Am\u00e1lia Mediterranean Raw Bar\" text in the footer is clipped.\n- The \"Doylestown, PA 18901\" text in the footer is clipped.\n- The \"(215) 602-7555\" text in the footer is clipped.\n- The \"nancy@amalia52.com\" text in the footer is clipped.\n- The \"Instagram\" text in the footer is clipped.\n- The \"Facebook\" text in the footer is clipped.\n- The \"Mon\u2013Thu 11:30 a.m.\u201310 p.m.\" text in the footer is clipped.\n- The \"Fri\u2013Sat 11:30 a.m.\u201310 p.m.\" text in the footer is clipped.\n- The \"Sun 1 p.m.\u20139 p.m.\" text in the footer is clipped.\n- The \"COURTYARD OFF STATE STREET\" text in the footer is clipped.\n- The \"DOYLESTOWN, PENNSYLVANIA\" text in the footer is clipped.\n\nVERDICT: DEFECTS"
+ },
+ "contact-desktop.png": {
+  "verdict": "DEFECTS",
+  "text": "- The \"Open in Maps\" button on the embedded map is partially cut off on the right side.\n- The text \"We only use what you send to answer you.\" is slightly misaligned to the left compared to the \"Send message\" button above it.\n- In the footer, the text \"Am\u00e1lia Mediterranean Raw Bar \u2014 a Portuguese kitchen, a full raw bar, and BYOB in downtown Doylestown, Pennsylvania.\" is not vertically centered with the Am\u00e1lia logo.\n- In the footer, the line \"COURTYARD OFF STATE STREET \u00b7 DOYLESTOWN, PENNSYLVANIA\" has uneven spacing between the words and the dot separator.\n\nVERDICT: DEFECTS"
+ },
+ "contact-mobile.png": {
+  "verdict": "DEF",
+  "text": "- The navigation items \"Menu\", \"Raw bar\", \"Kitchen\", \"BYOB\", and \"Visit\" are not aligned with the logo and restaurant name above them.\n- The text \"Forms land in the same inbox as the address below. For anything time-sensitive, call (215) 602-7555.\" has uneven line spacing, particularly between the first and second lines.\n- The input fields for \"Your name*\", \"Email*\", \"Phone\", and \"Message*\" have inconsistent vertical spacing between the label and the input box.\n- The text \"We only use what you send to answer you.\" is not vertically centered with the \"Send message\" button.\n- The \"ADDRESS\" and \"PHONE\" labels are not vertically aligned with their corresponding content.\n- The \"EMAIL\" and \"INSTAGRAM\" labels are not vertically aligned with their corresponding content.\n- The footer text \"Am\u00e1lia Mediterranean Raw Bar \u2014 a Portuguese kitchen, a full raw bar, and BYOB in downtown Doylestown, Pennsylvania.\" has inconsistent line spacing.\n- The footer text \"52 E. State Street, Doylestown, PA 18901 \u00b7 (215) 602-7555 \u00b7 nancy@amalia52.com \u00b7 Instagram @amalia_18901 \u00b7 Facebook\" has inconsistent line spacing and the links are not consistently underlined.\n- The footer text \"Open daily for lunch & dinner \u00b7 Mon\u2013Thu 11:30 a.m.\u20139 p.m. \u00b7 Fri\u2013Sat 11:30 a.m.\u201310 p.m. \u00b7 Sun 1 p.m.\u20139 p.m.\" has inconsistent line spacing.\n- The footer text \"COURTYARD OFF STATE STREET \u00b7 DOYLESTOWN, PENNSYLVANIA\" has inconsistent line spacing.\n\nVERDICT: DEF"
+ },
+ "home-desktop.png": {
+  "verdict": "CLEAN",
+  "text": "VERDICT: CLEAN"
+ },
+ "home-mobile.png": {
+  "verdict": "CLEAN",
+  "text": "VERDICT: CLEAN"
+ },
+ "menu-desktop.png": {
+  "verdict": "CLEAN",
+  "text": "VERDICT: CLEAN"
+ },
+ "menu-mobile.png": {
+  "verdict": "DEFECTS",
+  "text": "- The \"Call (215) 602-7555\" button in the main content area is not aligned with the \"Send a message\" button below it. The \"Call\" button is wider.\n- The \"Good to know\" box has a blue border that is slightly cut off at the top left corner.\n- In the footer, the email address \"nancy@amalia52.com\" is not clickable/underlined like the other links (Instagram, Facebook).\n- In the footer, the text \"COURTYARD OFF STATE STREET \u00b7 DOYLESTOWN, PENNSYLVANIA\" is not aligned with the content above it. It appears to be shifted slightly to the right.\n\nVERDICT: DEFECTS"
+ },
+ "portuguese-kitchen-desktop.png": {
+  "verdict": "DEFECTS",
+  "text": "The text \"Portuguese rice dishes & slow-cooked mains\" is clipped on the right side.\nThe text \"Am\u00e1lia Mediterranean Raw Bar \u2014 a Portuguese kitchen, a full raw bar, and BYOB in downtown Doylestown, Pennsylvania.\" in the footer is clipped on the right side.\nVERDICT: DEFECTS"
+ },
+ "portuguese-kitchen-mobile.png": {
+  "verdict": "DEFECTS",
+  "text": "- The text \"Am\u00e1lia Mediterranean Raw Bar\" in the header is slightly misaligned with the bean icon to its left.\n- In the \"Drawn on his CV\" section, the text \"Dante & Luigi's\" and \"16\" are not aligned with the corresponding \"\u2014 South Philly, age\" text.\n- In the \"Drawn on his CV\" section, the text \"La Voglia\" and \"2025\" are not aligned with the corresponding \"\u2014 chef-partner, sold\" text.\n- In the footer, the text \"Am\u00e1lia Mediterranean Raw Bar \u2014 a Portuguese kitchen, a full raw bar, and BYOB in downtown Doylestown, Pennsylvania.\" has inconsistent line spacing, with the first line being tighter than the subsequent lines.\n- In the footer, the email address \"nancy@amalia52.com\" is not fully visible, it is clipped.\n\nVERDICT: DEFECTS"
+ },
+ "privacy-desktop.png": {
+  "verdict": "CLEAN",
+  "text": "VERDICT: CLEAN"
+ },
+ "privacy-mobile.png": {
+  "verdict": "CLEAN",
+  "text": "VERDICT: CLEAN"
+ },
+ "raw-bar-desktop.png": {
+  "verdict": "CLEAN",
+  "text": "VERDICT: CLEAN"
+ },
+ "raw-bar-mobile.png": {
+  "verdict": "DEFECTS",
+  "text": "- The horizontal line under \"01 \u00b7 THE RAW BAR\" is slightly misaligned to the left.\n- The horizontal lines separating menu items are not consistently aligned with the text above them. Some are closer, some are further.\n- The \"See the full menu\" button and the \"Call (215) 602-7555\" button below it have inconsistent left margins.\n- In the footer, the text \"Am\u00e1lia Mediterranean Raw Bar \u2014 a Portuguese kitchen, a full raw bar, and BYOB in downtown Doylestown, Pennsylvania.\" has an uneven right margin compared to the contact information below it.\n- In the footer, the line \"COURTYARD OFF STATE STREET \u00b7\" is not centered with the \"DOYLESTOWN, PENNSYLVANIA\" line below it.\n\nVERDICT: DEFECTS"
+ },
+ "thanks-desktop.png": {
+  "verdict": "CLEAN",
+  "text": "VERDICT: CLEAN"
+ },
+ "thanks-mobile.png": {
+  "verdict": "DEFECTS",
+  "text": "The following defects were found:\n- The navigation links \"Raw bar\", \"Kitchen\", \"BYOB\", and \"Visit\" in the header are cut off on the right side.\n- The text \"Mediterranean Raw Bar\" in the footer is cut off on the right side.\n- The text \"Mon-Thu 11:30 a.m.-9 p.m. \u00b7 Fri-Sat 11:30 a.m.-10 p.m. \u00b7 Sun 1 p.m.-9 p.m.\" in the footer is cut off on the right side.\n\nVERDICT: DEFECTS"
+ },
+ "visit-desktop.png": {
+  "verdict": "CLEAN",
+  "text": "VERDICT: CLEAN"
+ },
+ "visit-mobile.png": {
+  "verdict": "CLEAN",
+  "text": "VERDICT: CLEAN"
+ },
+ "_backend_note": "vision_analyze backend timed out after crop-sheet passes; OpenRouter gemini-2.5-flash battery used for per-shot verdicts"
+}

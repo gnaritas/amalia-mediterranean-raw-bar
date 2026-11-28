@@ -802,7 +802,7 @@ nav a.btn.call{color:#fff}
 .hours{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
 .hours td{padding:13px 18px;border-bottom:1px dashed var(--line);font-size:1rem}
 .hours tr:last-child td{border-bottom:0}
-.hours td:last-child{text-align:right;font-weight:700;color:var(--garnet)}
+.hours td:last-child{text-align:right;font-weight:700;color:var(--garnet);white-space:nowrap}
 .nap-list{list-style:none;margin-top:18px}
 .nap-list li{padding:9px 0;border-bottom:1px dashed var(--line);font-size:.98rem}
 .nap-list li:last-child{border-bottom:0}
@@ -855,6 +855,11 @@ footer.site{background:var(--oxblood);color:#e9ddc7;border-top:6px solid;border-
   nav{gap:16px}
   header.site{padding:12px 18px}
   .cta-row{gap:10px}
+}
+@media (max-width:460px){
+  .facts li{flex-direction:column;gap:3px}
+  .hours td{padding:11px 12px;font-size:.93rem}
+  .hours td:last-child{white-space:nowrap}
 }
 '''
 

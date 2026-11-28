@@ -1,0 +1,14 @@
+00:0x card claim + gpu-gate idle check + state-card read (gates OPEN x3)
+00:1x pre-build dispatch re-verify: SERP x4, GBP pid website-field empty, handle-stem sweep (@amalia_18901 -> amalia18901* RDAP 404 x3), amalia52.com RDAP 200 NO-site-parked (0-byte root), 6 new stems unreg/foreign park -> no-site stands
+00:2x facts harvest: Inquirer 11-25 review (menu ranges starters $7-$29 / salads $12-$22 / entrees $31-$43, dishes, chef David Marques, courtyard, BYOB, 92 seats 2 rooms), CVB listing 8918 (7dp lunch+dinner daily, nancy@ email), FB intro + IG bio (hours Sun 1-9)
+00:3x design system: fado & azulejo identity -- garnet #5A1E2E / cream #FBF7EF / azulejo cobalt #1E4C7A / gold #C9A227; Fraunces + Manrope + Space Mono (local @font-face woff2 subset self-hosted, zero third-party runtime); oyster-line wave glyph, azulejo tile strip, brass hairline
+00:4x generator build_pages.py -> 15 files; JSON-LD: Restaurant + BakeryOrCafe? (Restaurant subtype with servesCuisine Portuguese/Seafood, NAP+geo+priceRange, opening hours 3 groups), 3x Service nodes + 3x MenuItem groups, FAQPage, BreadcrumbList per page; OG per page
+00:5x identity sweep: _verify.py pass fail[] warn[]; grep sweep public/ + server.js dynamic 502 copy: zero builder tokens
+01:0x git repo gnaritas/amalia-mediterranean-raw-bar (public) initial push; railway up -> project cap hit -> co-hosted service in the-plain-bar shell; railway domain -> amalia-mediterranean-raw-bar-demo.up.railway.app; BREVO_API_KEY set (xkeysib-onward extraction, fingerprint == working sibling); canonical re-pinned to -demo host pre-sweep
+01:1x deploy live: 18-path curl walk 200 + X-Robots-Tag noindex on all + /healthz + /open 43B gif + /contact 303->/thanks; live _verify PASS
+01:2x og.png make_og.py 1200x630; live sha == local sha
+01:3x render-sweep pass 1: 20 shots dsf2 both viewports; DOM gate 0 defects; battery 10 pages -> 13 raw claims -> adjudication: 2 real (hours mid-abbreviation wrap; facts-row misalignment), rest calibration/artifact-class (map partial UI, scrollbar gutter, design wave overlap, azulejo strip, pill tangent)
+01:4x fix: .hours td:last-child nowrap + 460px block (facts stack, hours padding) in public/style.css AND build_pages.py CSS constant (source-of-truth sync)
+01:5x redeploy d1e3613c; live style.css md5 == local md5; re-capture 4 affected shots cache-disabled
+02:0x re-measure: hours rows 46px single-line right 366<390 both mobile pages; facts li stacked 71px no truncation; native-res re-crops clean (vision YES/YES); battery re-pass home+visit 4/4 CLEAN
+02:1x close-out: relay 303 re-proven live 09:18Z; evidence.json + run.log written; git commit + push; mirror to projects/websites/sites/; lane.db deploys+services rows via sites_agency_state.py then export+verify
