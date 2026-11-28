@@ -1,0 +1,9 @@
+{
+  "name": "amalia-mediterranean-raw-bar-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Amália Mediterranean Raw Bar — Doylestown PA — Portuguese kitchen, raw bar & BYOB (template v2)",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" }
+}
